@@ -1,0 +1,78 @@
+body{
+    background-image: url(images/orbit2.jpg);
+    background-repeat: no-repeat;
+    background-size:cover;
+    color: white;
+    font-size:large;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.navbar{
+    display: flex;
+    /* flex-direction: row; */
+    /* flex-wrap: wrap; */
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main_div{
+    /* display: flex; */
+    display: grid;
+    /* flex-direction: column; */
+    place-items: center;
+    /* text-align: center; */
+    margin-top: 100px;
+}
+
+h3{
+    margin-left: 100px;
+}
+
+a{
+    padding: 0 10px;
+    color: white;
+    text-decoration: none;
+}
+
+
+.sign_in {
+    background: transparent;
+    border: solid white 1px;
+}
+
+button{
+    padding: 8px 20px 8px 20px;
+    border-style: none;
+    border-radius: 6px;
+    color: white;
+    background: linear-gradient(190deg, rgb(31,133, 200), rgb(140, 71, 250) );
+}
+
+.sign{
+    margin-right: 100px;
+    display: flex;
+    gap: 12px;
+}
+
+h1{
+    /* text-align: center; */
+    font: 60px sans-serif ;
+    font-weight: 600;
+    /* margin: auto auto 20px auto; */
+}
+h5{
+    margin: 0;
+    text-align: center;
+    font-weight: 3;
+    opacity: 0.8;
+
+}
+
+#get_started{
+    width: fit-content;
+    margin-top: 20px;
+    padding: 15px 20px 15px 20px;
+}
